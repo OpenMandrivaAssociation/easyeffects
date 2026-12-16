@@ -2,7 +2,7 @@
 
 Summary:	Audio equalizer, filters and effects for PipeWire applications
 Name:	easyeffects
-Version:	8.3.2
+Version:	8.3.3
 Release:	1
 License:	GPL-3.0-or-later
 Group:	Sound/Mixers
