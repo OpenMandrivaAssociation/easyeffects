@@ -53,6 +53,7 @@ BuildRequires:	pkgconfig(nlohmann_json)
 BuildRequires:	pkgconfig(Qt6Core) >= 6.11.2
 BuildRequires:	pkgconfig(Qt6DBus)
 BuildRequires:	pkgconfig(Qt6Graphs)
+BuildRequires:	cmake(Qt6Graphs2DImpl)
 BuildRequires:	pkgconfig(Qt6Gui)
 BuildRequires:	pkgconfig(Qt6Network)
 BuildRequires:	pkgconfig(Qt6Qml)
